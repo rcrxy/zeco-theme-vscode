@@ -344,13 +344,7 @@
             }
         },
         {
-            "scope": [
-                "variable",
-                "constant.other.placeholder",
-                "entity.name.variable",
-                "meta.object.member",
-                "meta.definition.variable.name"
-            ],
+            "scope": ["variable", "constant.other.placeholder", "entity.name.variable", "meta.definition.variable.name"],
             "settings": {
                 "foreground": "#669EE9FF",
                 "fontStyle": ""
