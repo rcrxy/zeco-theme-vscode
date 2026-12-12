@@ -556,7 +556,6 @@
         },
         {
             "scope": [
-                // "string",
                 "ref.matchtext",
                 "text.html.derivative",
                 "meta.embedded.assembly",
@@ -566,7 +565,9 @@
                 "storage.type.function.arrow.ts",
                 "meta.property-value.css",
                 "punctuation.definition.entity.css",
-                "punctuation.separator.namespace.xml"
+                "punctuation.separator.namespace.xml",
+                "string.quoted.double",
+                "string.quoted.single"
             ],
             "settings": {
                 "foreground": "#FFFFFFFF",
